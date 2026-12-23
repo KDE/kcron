@@ -4,13 +4,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcron\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-27 13:40+0000\n"
-"PO-Revision-Date: 2024-10-29 19:37+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -82,7 +83,7 @@ msgstr "Lietotāja %1 „cron“ tabula"
 #: src/crontablib/ctcron.cpp:85
 #, kde-format
 msgid "No password entry found for uid '%1'"
-msgstr "Neizdevās atrast „uid-a“ „%1“ paroles ierakstu"
+msgstr "Lietotājam ar UID „%1“ nav atrasts paroles ieraksts"
 
 #: src/crontablib/ctcron.cpp:224
 #, kde-format
@@ -115,12 +116,12 @@ msgid ""
 "%2</pre><strong>Error Output :</strong><pre>%3</pre>"
 msgstr ""
 "<p><strong>Komanda:</strong> %1</p><strong>Standarta izvade:</strong><pre>"
-"%2</pre><strong>Kļūdas izvade :</strong><pre>%3</pre>"
+"%2</pre><strong>Kļūdu izvade:</strong><pre>%3</pre>"
 
 #: src/crontablib/ctcron.cpp:264
 #, kde-format
 msgid "An error occurred while updating crontab."
-msgstr "Gadījās kļūda, atjaunojot „cron“ tabulu."
+msgstr "Gadījās kļūda, atjauninot „cron“ tabulu."
 
 #: src/crontablib/ctcron.cpp:272
 #, kde-format
@@ -216,27 +217,27 @@ msgstr "14."
 #: src/crontablib/ctdom.cpp:35
 #, kde-format
 msgid "15th"
-msgstr "16."
+msgstr "15."
 
 #: src/crontablib/ctdom.cpp:35
 #, kde-format
 msgid "16th"
-msgstr "17."
+msgstr "16."
 
 #: src/crontablib/ctdom.cpp:35
 #, kde-format
 msgid "17th"
-msgstr "18."
+msgstr "17."
 
 #: src/crontablib/ctdom.cpp:36
 #, kde-format
 msgid "18th"
-msgstr "19."
+msgstr "18."
 
 #: src/crontablib/ctdom.cpp:36
 #, kde-format
 msgid "19th"
-msgstr "20."
+msgstr "19."
 
 #: src/crontablib/ctdom.cpp:36
 #, kde-format
@@ -381,11 +382,10 @@ msgid ""
 "\n"
 "Check the crontab man page for further details."
 msgstr ""
-"Jums ir aizliegts lietot  „KCron“\t                      tas izdarīts ar vai "
-"nu ar „/etc/cron.allow“ datni, vai arī „/etc/cron.deny“ datni."
-"\t                      \n"
+"Jums ir liegts izmantot „KCron“\t                      ar datni /etc/cron."
+"allow vai /etc/cron.deny.\t                      \n"
 "\n"
-"Vairāk informācijas varat atrast „crontab“ „man“ lapā."
+"Sīkāku informāciju skatiet crontab man lapā."
 
 #: src/crontablib/ctmonth.cpp:22
 #, kde-format
@@ -457,7 +457,7 @@ msgstr "Decembris"
 #: src/crontablib/ctSystemCron.cpp:29
 #, kde-format
 msgid "root"
-msgstr "sakne"
+msgstr "root"
 
 #: src/crontablib/cttask.cpp:265
 #, kde-format
@@ -519,9 +519,9 @@ msgstr "Plkst. %1"
 #, kde-format
 msgid "Every minute"
 msgid_plural "Every %1 minutes"
-msgstr[0] "Ik %1 minūti"
-msgstr[1] "Ik %1 minūtes"
-msgstr[2] "Ik %1 minūtes"
+msgstr[0] "Ik pēc %1 minūtes"
+msgstr[1] "Ik pēc %1 minūtēm"
+msgstr[2] "Ik pēc %1 minūtēm"
 
 #: src/crontablib/ctunit.cpp:177
 #, kde-format
@@ -531,17 +531,17 @@ msgstr ","
 #: src/crontablib/ctvariable.cpp:134
 #, kde-format
 msgid "Override default home folder."
-msgstr "Pārrakstīt noklusējuma mājas mapi."
+msgstr "Pārdefinēt noklusējuma mājas mapi."
 
 #: src/crontablib/ctvariable.cpp:136
 #, kde-format
 msgid "Email output to specified account."
-msgstr "Sūtīt e-pastu norādītajam adresātam."
+msgstr "Sūtīt izvadi pa e-pastu uz norādīto kontu."
 
 #: src/crontablib/ctvariable.cpp:138
 #, kde-format
 msgid "Override default shell."
-msgstr "Pārrakstīt noklusēto čaulu."
+msgstr "Pārdefinēt noklusējuma čaulu."
 
 #: src/crontablib/ctvariable.cpp:140
 #, kde-format
@@ -562,7 +562,7 @@ msgstr "Lokālais mainīgais"
 #, kde-format
 msgctxt "Do not use any quote characters (') in this string"
 msgid "End of script execution. Type Enter or Ctrl+C to exit."
-msgstr "Skripta izpilde beigusies. Nospiediet „Ctrl+C“, lai izietu."
+msgstr "Skripta izpilde beigusies. Nospiediet Enter vai Ctrl+C, lai izietu."
 
 #: src/taskvalidator.cpp:109
 #, kde-kuit-format
@@ -574,86 +574,74 @@ msgstr "<message>Izvēlieties programmu, ko palaist</message>"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<message>Please type a valid command line</message>"
-msgstr "<message>Ierakstiet derīgu komandu</message>"
+msgstr "<message>Ierakstiet derīgu komandrindu</message>"
 
 #: src/taskvalidator.cpp:140
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "<message>Please select an executable program</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<message>File exists but is not executable: <filename>%1</filename></message>"
-msgstr "<message>Atlasiet izpildāmo programmu</message>"
+msgstr ""
+"<message>Datne pastāv, bet nav izpildāma: <filename>%1</filename></message>"
 
 #: src/taskvalidator.cpp:145
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "<message>Please enter the variable name</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "<message>File not found: <filename>%1</filename></message>"
-msgstr "<message>Ierakstiet mainīgā nosaukumu</message>"
+msgstr "<message>Datne nav atrasta: <filename>%1</filename></message>"
 
 #: src/taskvalidator.cpp:165
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "<message>Please type a valid command line</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "<message>Command not found: <command>%1</command></message>"
-msgstr "<message>Ierakstiet derīgu komandu</message>"
+msgstr "<message>Komanda nav atrasta: <command>%1</command></message>"
 
 #: src/taskvalidator.cpp:181
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "<message>Please select from the <b>Months</b> section</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<message>Please select from the <emphasis strong=\"1\">Months</emphasis> "
 "section</message>"
-msgstr "<message>Atlasiet no <b>mēnešu</b> sadaļas</message>"
+msgstr ""
+"<message>Atlasiet sadaļā <emphasis strong=\"1\">Mēneši</emphasis></message>"
 
 #: src/taskvalidator.cpp:199
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "<message>Please select from the <b>Months</b> section</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<message>Please select from the <emphasis strong=\"1\">Days of Month</"
 "emphasis> section</message>"
-msgstr "<message>Atlasiet no <b>mēnešu</b> sadaļas</message>"
+msgstr ""
+"<message>Atlasiet sadaļā <emphasis strong=\"1\">Mēneša dienas</emphasis></"
+"message>"
 
 #: src/taskvalidator.cpp:217
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "<message>Please select from either the <b>Days of Month</b> or the "
-#| "<b>Days of Week</b> section</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<message>Please select from the <emphasis strong=\"1\">Days of Week</"
 "emphasis> section</message>"
 msgstr ""
-"<message>Atlasiet no <b>mēneša dienas</b> vai <b>nedēļas dienas</b> sadaļas</"
+"<message>Atlasiet sadaļā <emphasis strong=\"1\">Nedēļas dienas</emphasis></"
 "message>"
 
 #: src/taskvalidator.cpp:235
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "<message>Please select from the <b>Hours</b> section</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<message>Please select from the <emphasis strong=\"1\">Hours</emphasis> "
 "section</message>"
-msgstr "<message>Atlasiet no <b>stundu</b> sadaļas</message>"
+msgstr ""
+"<message>Atlasiet sadaļā <emphasis strong=\"1\">Stundas</emphasis></message>"
 
 #: src/taskvalidator.cpp:253
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "<message>Please select from the <b>Minutes</b> section</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "<message>Please select from the <emphasis strong=\"1\">Minutes</emphasis> "
 "section</message>"
-msgstr "<message>Atlasiet no <b>minūšu</b> sadaļas</message>"
+msgstr ""
+"<message>Atlasiet sadaļā <emphasis strong=\"1\">Minūtes</emphasis></message>"
 
 #: src/ui/main.qml:46
 #, kde-format
@@ -665,13 +653,13 @@ msgstr "Rādīt:"
 #, kde-format
 msgctxt "@title:tab"
 msgid "User Schedule"
-msgstr "Lietotāja plānotājs"
+msgstr "Lietotāja plānojums"
 
 #: src/ui/main.qml:56
 #, kde-format
 msgctxt "@title:tab"
 msgid "System Schedule"
-msgstr "Sistēmas plānotājs"
+msgstr "Sistēmas plānojums"
 
 #: src/ui/main.qml:65
 #, kde-format
@@ -693,8 +681,8 @@ msgid ""
 "emails. <link url='%1'>Learn more</link>"
 msgstr ""
 "Plānojiet programmu palaišanu fonā. Iestatiet uzdevumus, ko palaist pēc "
-"noteikta grafika un automatizējiet atkārtojošus uzdevumus, piemēram, datņu "
-"lejupielādēšanu vai e-pastu sūtīšanu. <link url='%1'>Uzziniet vairāk</link>"
+"noteikta grafika, un automatizējiet atkārtotus uzdevumus, piemēram, datņu "
+"lejupielādi vai e-pastu sūtīšanu. <link url='%1'>Uzziniet vairāk</link>"
 
 #: src/ui/Onboarding.qml:27
 #, kde-format
@@ -718,25 +706,25 @@ msgstr "Jauns uzdevums"
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
-msgstr ""
+msgstr "Saglabāt"
 
 #: src/ui/TaskPage.qml:35
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Save"
-msgstr ""
+msgstr "Saglabāt"
 
 #: src/ui/TaskPage.qml:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Create"
-msgstr ""
+msgstr "Izveidot"
 
 #: src/ui/TaskPage.qml:46
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Create"
-msgstr ""
+msgstr "Izveidot"
 
 #: src/ui/TaskPage.qml:92
 #, kde-format
@@ -778,7 +766,7 @@ msgstr "Palaist:"
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "When system starts"
-msgstr "Sistēmai ieslēdzoties"
+msgstr "Palaižot sistēmu"
 
 #: src/ui/TaskPage.qml:161
 #, kde-format
