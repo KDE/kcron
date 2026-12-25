@@ -387,6 +387,4 @@ void TasksModel::remove(Task *task)
     delete task;
 }
 
-#include "tasksmodel.moc"
-
 #include "moc_tasksmodel.cpp"

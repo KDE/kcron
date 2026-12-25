@@ -151,6 +151,4 @@ QString CronPrinter::getTitle(CTCron *cron)
     return title;
 }
 
-#include "cronPrinter.moc"
-
 #include "moc_cronPrinter.cpp"

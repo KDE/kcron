@@ -352,6 +352,4 @@ void VariablesModel::remove(Variable *variable)
     delete variable;
 }
 
-#include "variablesmodel.moc"
-
 #include "moc_variablesmodel.cpp"

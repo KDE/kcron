@@ -215,6 +215,4 @@ void Task::setMinuteEnabled(int minute, bool enabled)
     mTask->minute.setEnabled(minute, enabled);
 }
 
-#include "task.moc"
-
 #include "moc_task.cpp"

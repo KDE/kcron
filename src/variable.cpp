@@ -148,6 +148,4 @@ bool Variable::hasChanges() const
     return mVariable->dirty();
 }
 
-#include "variable.moc"
-
 #include "moc_variable.cpp"

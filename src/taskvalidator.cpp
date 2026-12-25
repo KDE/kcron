@@ -257,6 +257,4 @@ bool TaskValidator::validateMinutes()
     return isValid;
 }
 
-#include "taskvalidator.moc"
-
 #include "moc_taskvalidator.cpp"

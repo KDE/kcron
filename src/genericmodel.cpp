@@ -50,6 +50,4 @@ QItemSelectionModel *GenericModel::selectionModel() const
     return mSelectionModel;
 }
 
-#include "genericmodel.moc"
-
 #include "moc_genericmodel.cpp"
