@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdeadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-27 13:40+0000\n"
-"PO-Revision-Date: 2026-11-23 17:57+0300\n"
+"PO-Revision-Date: 2026-12-29 17:34+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/cronPrinter.cpp:62
 msgctxt "@title Note: that is an HTML tag"
@@ -33,13 +33,13 @@ msgstr "<b>Görevler</b>"
 #: src/cronPrinter.cpp:63
 msgctxt "@title Note: that is an HTML tag"
 msgid "<b>Environment Variables</b>"
-msgstr "<b>Çevre Değişkenleri</b>"
+msgstr "<b>Ortam Değişkenleri</b>"
 
 #: src/cronPrinter.cpp:102 src/ui/TasksComponent.qml:66
 #, kde-format
 msgctxt "@title:column"
 msgid "Scheduling"
-msgstr "Planlanıyor"
+msgstr "Zamanlama"
 
 #: src/cronPrinter.cpp:102 src/ui/TasksComponent.qml:75
 #, kde-format
@@ -1133,7 +1133,7 @@ msgstr "Bu değişkeni etkinleştir"
 #, kde-format
 msgctxt "@title:group"
 msgid "Environment Variables"
-msgstr "Çevre Değişkenleri"
+msgstr "Ortam Değişkenleri"
 
 #: src/ui/VariablesComponent.qml:112
 #, kde-format
